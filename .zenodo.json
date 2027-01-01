@@ -1,0 +1,35 @@
+{
+  "title": "Unconditional high-energy arithmetic quantum unique ergodicity for SL(d) newforms of varying squarefree level and of d-th-power-free level in prime dimension",
+  "upload_type": "publication",
+  "publication_type": "preprint",
+  "access_right": "open",
+  "license": "cc-by-4.0",
+  "version": "1.0.0",
+  "publication_date": "2027-01-01",
+  "creators": [
+    {
+      "name": "Peng, Qian",
+      "orcid": "0009-0009-2486-2485"
+    },
+    {
+      "name": "Wu, Peiwei",
+      "orcid": "0009-0008-3096-1669"
+    }
+  ],
+  "contributors": [
+    {
+      "name": "Peng, Qian",
+      "type": "ContactPerson",
+      "orcid": "0009-0009-2486-2485"
+    }
+  ],
+  "description": "We prove uniform tightness and high-energy arithmetic quantum unique ergodicity for spherical cuspidal newforms of every squarefree level on congruence quotients of SL(d, R) for d at least 4. In prime dimension we obtain both conclusions for every d-th-power-free level. The number of prime divisors may tend to infinity, and every fixed prime may eventually divide the level. We work with exact conductor and trivial central character, projecting squared mass to the space of unimodular lattices. A uniform power bound for the first minimum follows from a separate supply of primes at each parabolic rank. For windows ending at P, we obtain a stretched exponential estimate when the exponent cap grows as (log P)^a for a fixed nonnegative a less than one half. For arbitrary bounded exponents, every vague limit at high energy is a multiple of Haar probability. The identification uses a spherical radial equation at the real place and counts of arithmetic returns to shrinking sets of planes. At a ramified prime p a rank k can have zero height displacement exactly when d divides k times the exponent of p in the level. We construct escaping functions satisfying the ramified identities at these resonances and prove that they have nonzero constant terms.",
+  "notes": "The manuscript is licensed under CC BY 4.0. The verification code is licensed under the MIT License.",
+  "related_identifiers": [
+    {
+      "identifier": "https://github.com/zxcipo753/unconditional-high-energy-que-sld-newforms-varying-level-unbounded-prime-factors",
+      "relation": "isPartOf",
+      "scheme": "url"
+    }
+  ]
+}
