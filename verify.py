@@ -1131,26 +1131,6 @@ def radial_metric():
           "| block multidegrees", patterns)
 
 
-
-def growing_supply():
-    trials = 0
-    for i in range(200):
-        a = Q(i, 400)
-        b = Q(5, 6)-a/3
-        q = Q(2, 3)
-        check(q < b < 1)
-        check(q*(1+a) < 1 and b-1+q*a < 0)
-        check(b-2+2*q > 0 and b-1+q > 0)
-        for d in range(4, 17):
-            for k in range(1, d):
-                check(Q(2, 20*d*d) < Q(1, 2*k*(d-k)))
-                trials += 1
-    for L in range(1, 15):
-        for A in range(3, 30):
-            check(Q(2*A*L, 4*L) == Q(A, 2) < A)
-    print("Varying cap OK | shift separations", trials)
-
-
 def main():
     incidence_checks()
     coprime_transport()
@@ -1161,7 +1141,6 @@ def main():
     full_flag_model()
     balanced_digit()
     radial_metric()
-    growing_supply()
     audit_gl()
     audit_flags()
     row_reverse()

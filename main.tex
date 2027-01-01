@@ -27,7 +27,6 @@
 \DeclareMathOperator{\vol}{vol}
 \DeclareMathOperator{\dist}{dist}
 \newtheorem{theorem}{Theorem}
-\newtheorem*{theorema}{Theorem 1a}
 \newtheorem*{corollary}{Corollary}
 \newtheorem{proposition}{Proposition}[section]
 \newtheorem{lemma}[proposition]{Lemma}
@@ -37,7 +36,7 @@
 \raggedbottom
 
 \title{Unconditional high-energy arithmetic quantum unique ergodicity for $\mathrm{SL}_d$ newforms of varying squarefree level and of $d$-th-power-free level in prime dimension}
-\author{Qian Peng\thanks{Email: \texttt{qianpeng@student.unimelb.edu.au}.} \and Peiwei Wu}
+\author{Qian Peng\thanks{Corresponding author: \texttt{qianpeng@student.unimelb.edu.au}} \and Peiwei Wu}
 \date{January 1, 2027}
 
 \begin{document}
@@ -49,14 +48,14 @@ newforms of every squarefree level on congruence quotients of $\mathrm{SL}_d(\ma
 prime dimension we obtain both conclusions for every $d$-th-power-free level. The number of prime divisors
 may tend to infinity, and every fixed prime may eventually divide the level. We work with exact conductor
 and trivial central character, projecting squared mass to the space of unimodular lattices. A uniform power
-bound for the first minimum follows from a separate supply of primes at each parabolic rank. For windows
-ending at $P$, allowing the exponent cap to grow as $(\log P)^a$ with $0\le a<1/2$ gives a stretched
-exponential estimate. For arbitrary bounded exponents,
-every vague limit at high energy is a multiple of Haar probability. The identification uses a spherical
-radial equation at the real place and counts of arithmetic returns to shrinking sets of planes. At a
-ramified prime a rank $k$ can have zero height displacement exactly when $d\mid k v_p(N)$. We construct
-escaping functions satisfying the ramified identities at these resonances and prove that they have nonzero
-constant terms.
+bound for the lower tail of the first minimum follows from a separate supply of unramified or nonresonant
+primes of bounded exponent at each parabolic rank. For arbitrary bounded exponents, every vague limit at
+high energy is a multiple of Haar probability. This conclusion allows exceptions of unrestricted depth
+subject to a counting bound on the exceptional primes. The identification uses a spherical radial equation
+at the real place and counts of arithmetic returns to shrinking sets of planes.
+At a ramified prime $p$ a rank $k$ can have zero height displacement exactly when $d\mid k v_p(N)$.
+We construct escaping functions satisfying the ramified identities at these resonances and prove that they
+have nonzero constant terms.
 \end{abstract}
 
 \tableofcontents
@@ -115,16 +114,6 @@ In particular the probabilities are uniformly tight and every fixed positive pow
 uniformly integrable.
 \end{theorem}
 
-\begin{theorema}[Growing exponents]
-In (S) replace $b$ in the prime window by $A(\log P)^a$, for fixed $A>0$ and $0\le a<1/2$, keeping the
-divisibility condition and the prime count. Then for some $C,c>0$ and $\beta=5/6-a/3$,
-\[
- \nu_f\{\ell_1<r\}\le C\exp\big(-c(\log(1/r))^\beta\big)
- \qquad(0<r\le1).
-\]
-The same tightness and logarithmic moment conclusions hold.
-\end{theorema}
-
 \begin{theorem}[High-energy equidistribution]\label{thm:que}
 Under (S) and (B), along every sequence with $E\to+\infty$ one has $\nu_f\Rightarrow m_X$. The ordered trace
 frame limits defined in~\S~7.2 are also Haar probabilities.
@@ -160,9 +149,18 @@ on a fixed sequence of primes growing at least geometrically, with exponent one 
 product. The exceptional count is then $O(\log Y)$, so both conditions still hold. Different cuts can use
 different sets of primes.
 
+\paragraph{Related work.}
+Our \href{https://doi.org/10.5281/zenodo.25870138}{fixed-level work on $\SL_d$} treats arbitrary compact
+types on a single congruence quotient using signed boundary estimates, cone counts, entropy and symplectic
+compression. Our \href{https://doi.org/10.5281/zenodo.25869479}{work on $\SL_3$ at cube-free level}
+uses ramified incidence and equality of marginals as the level varies. Here we obtain estimates uniform
+in the level for spherical newforms in dimension $d\ge4$. We allow the prime supply to vary with the cut
+and treat the additional obstruction from two blocks of equal dimension. We give the arguments needed
+here without assuming the results of either paper.
+
 \subsubsection*{Structure of the proof}
-Sections~2--6 prove the two tail estimates. A single maximum compares all ranks. At unramified primes we use
-signed quadratic forms to control adjoints in a parabolic decomposition. At ramified primes the reversal
+Sections~2--6 prove the power bound of Theorem~1. A single maximum compares all ranks. At unramified primes
+we use signed quadratic forms to control adjoints in a parabolic decomposition. At ramified primes the reversal
 shifts a logarithmic height by an exact rational multiple of $\log p$. Equality of the other label marginals
 permits summation with the weights at the maximum.
 
@@ -221,16 +219,15 @@ about the cover, including its uniform conditional measures. The array conventio
 \end{gathered}
 \]
 
-Use the generic newform theorem of Jacquet, Piatetski-Shapiro and Shalika~\cite{JPSS}. At the conductor the
-fixed space for the last-row mirabolic congruence subgroup has dimension one and at every lower exponent it
-vanishes. Cuspidal $\GL_d$ factors are generic by the global Whittaker expansion and local
-factorization~\cite{Shalika}. A central unit adjusts the last entry of the row, so the statement at the
+Use the generic newform theorem of Jacquet, Piatetski-Shapiro and Shalika~\cite{JPSS} with Jacquet's
+correction~\cite{Jacquet}. The fixed space for the last-row mirabolic congruence subgroup has dimension
+one at the conductor and vanishes at every lower exponent. The dimension at the conductor is also the
+case $j=0$ of Reeder's fixed-space formula~\cite{Reeder} stated in~\S~15.2. Cuspidal $\GL_d$ factors are
+generic by the global Whittaker expansion and local factorization~\cite{Shalika}. A central unit adjusts
+the last entry of the row, so the statement at the
 conductor gives the full $K_0$ line with this central character. Thus for each $e>0$ the array has mean
 zero on the lifts of each line modulo $p^{e-1}$, the reduction at $e=1$ being a singleton. This average is
-the preceding compact projection with the other variables fixed. In particular exact conductor is imposed on
-the representation. The unchanged pullback of a fixed lower-level form has identical projected density at
-every multiple level, and even a translate of least vector level $N$ in an old representation fails the
-newness test. Fixed energy also fails the hypothesis of Theorem~2.
+the preceding compact projection with the other variables fixed.
 
 To see the projection explicitly, let $K_1(p^j)$ fix the last coordinate row modulo $p^j$ and let
 $K_0(p^j)$ fix its projective class, with both
@@ -239,6 +236,13 @@ last coordinate row. Dividing by this central unit gives an element of $K_1(p^j)
 the two fixed spaces for trivial central character. The orbit of any lift under the preceding stabilizer is
 the whole reduction fiber by the same pivot elimination, with shears congruent to the identity at the
 preceding modulus when $j\ge2$. Averaging over the stabilizer thus gives the asserted zero sum.
+
+It is the conductor of the representation that excludes oldforms. Even a vector of least level $N$ is
+excluded if its representation has smaller conductor. The zero sum alone is weaker. For example, in an
+unramified generic representation with trivial central character the $K_0(1)$- and $K_0(p)$-fixed spaces
+have dimensions $1$ and $d$ by Reeder's formula. The orthogonal complement of the former in the latter
+has dimension $d-1$ and satisfies the zero sum. An unchanged pullback from lower level has the same
+projected density at every multiple level. Fixed energy also fails the hypothesis of Theorem~2.
 
 Let $\Lambda_L$ be the preimage of $L$. The reversal $\mathcal R_p$ takes
 \[
@@ -1119,7 +1123,7 @@ increasing the implicit constant. If $Y=\log^+(1/\ell_1)$ and $a>0$, then
  \int_{\{Y>M\}}Y^a\,d\nu_f
  =M^a\nu_f\{Y>M\}+a\int_M^\infty u^{a-1}\nu_f\{Y>u\}\,du .
 \]
-The right side tends uniformly to zero under either tail bound.
+By~\eqref{eq:6.2} the right side tends uniformly to zero as $M\to\infty$.
 
 \paragraph{Finite marked measures at ramified primes.}
 
@@ -1131,57 +1135,6 @@ satisfying $d\mid ek$, the marginal on the marked base is the same at both ends 
 $x$ values differ by at least $\log p/(km)$. Such couplings are impossible for arbitrarily large $p$, since
 one fixed bounded $x$ interval has marginal probability greater than $1/2$. This proves the marked exclusion
 for option 1 of~\S~1. The argument for a list that may be empty uses the invariant nonempty event only.
-
-\subsection{Tightness with a growing exponent bound}\label{sec:6.1}
-
-We prove Theorem~1a, retaining a power-sized number of suppliers while allowing their individual depths to
-increase. This also shows the distinction between the depth needed for finite-level localization and that
-used later in the passage to frame limits. At a hypothetical unbounded sequence of maxima replace the
-choices of~\S~5 by
-\[
-\begin{gathered}
- \max_{t\ge 0} S(t)\exp((1+t)^\beta),\qquad \beta=\tfrac56-\tfrac a3,\\
- \sigma=\beta(1+t)^{\beta-1},\qquad P=\exp(t^{2/3}),\\
- w=\frac{\log P}{20d},\qquad w'=\frac{\log P}{20d^2}.
-\end{gathered}
-\]
-Existence follows from~\eqref{eq:2.0} and~\S~2.2 as before. We have $2/3<\beta<1$ and $\beta+2a/3<1$.
-The analogue of~\eqref{eq:5.1} is
-\[
-\frac{S(u)}{S(t)}\le\exp\big(-\sigma(u-t)-ct^{\beta-2}(u-t)^2\big)\qquad(t/3\le u\le 3t).
-\]
-Indeed the second derivative of the positive power has magnitude comparable to $t^{\beta-2}$ throughout the
-interval. With the same tilted vector, the central lower bound follows from $\sigma w'$ tending to infinity,
-and its norm outside either strip is bounded by $O(\sqrt t\exp(-c' t^{\beta-2/3}))$ using unit strips. In
-particular it is $o(1)$. At the two remote $x$ endpoints, neighborhoods of any width $o(t)$ have tilted mass
-$O(\exp(-c' t^\beta))$. At the $D$ boundary,~\eqref{eq:2.1} applies in each strip to all retained inputs
-with $1<D\le \exp(o(t))$. After tilting it saves $\exp(-c'' t^\beta)$ since $\sigma t$ is comparable to
-$t^\beta$.
-
-Good-prime words still move the cutoffs by $O(\log P)$ and cost at most a fixed power of $P$. The decay at
-the two ends of the interval absorbs every such power since $\beta>2/3$. In~\eqref{eq:5.3} the parameter
-$q$ still tends to zero on the large-root alternative since $\sigma \to 0$. In~\eqref{eq:6.1} use the same
-$\varepsilon$ as before and eventually $\sigma \le \varepsilon/10$. Thus all good-prime arguments
-through~\S~6 apply with these replacements. In particular the central $o(1)$ is used after the uniform
-word bounds, never multiplied by a fixed positive power of $P$.
-
-For a ramified reversal each of $x$ and $\log D$ changes by at most
-\[
-A(\log P)^{1+a}=o(t).
-\]
-The unweighted reversal and the incidence maps have norm at most one with the averaged labels. There is no
-degree cost. The largest squared tilt multiplier is $\le P^{\sigma A(\log P)^a}=P^{o(1)}$ since
-$\beta-1+2a/3<0$. The remote savings therefore suffice also for the tilted reversal error, uniformly. The
-loss from positive shifts tends to zero since $\sigma \log P$ tends to infinity. The variable $a_p$
-in~\S~5.2 is now bounded by $P^{o(1)}=o(n)$ if $n\ge P^\eta/2$. The central interval of radius $w'$ and
-its shift are disjoint as before. The same other-prime marginal bound and the summation with $W\le 5n$ give
-a contradiction. This excludes unbounded maxima and proves the stated stretched-exponential estimate by the
-comparison with the first minimum in~\S~6.
-
-For example let $p$ run through all primes up to a growing cutoff and choose the exponent $1+
-d\lfloor(\log p)^a\rfloor$ with fixed $0<a<1/2$. There is no fixed good prime, and every fixed bound on
-the positive exponent eventually misses whole windows. Theorem~1a proves tightness for this family. This
-example alone gives no corresponding application of Theorem~3.
 
 \section{Packets and spherical dynamics at the real place}\label{sec:7}
 
@@ -1230,7 +1183,8 @@ For a smooth compactly supported scalar test $a$ on $X\times \mathfrak{g}$ defin
 \]
 where $\chi$ is smooth, one near zero, supported in a fixed ball. Fourier decay gives integrable bounds for
 every fixed number of $g,w$ derivatives of $\widehat{a}$, uniformly in $g$ with arbitrary polynomial weights
-in $w$. These follow by integration by parts in $\xi$. Use $\langle u,v\rangle=\int u^* v$. We have
+in $w$. These follow by integration by parts in $\xi$. The packet inner product
+$\langle u,v\rangle=\int u^* v$ is conjugate-linear in the first slot. We have
 \begin{equation}
 \int a\,d\rho_h=\langle f,Q_h(a)f\rangle+O_a(\sqrt h).
 \tag{7.1}\label{eq:7.1}
@@ -1343,15 +1297,17 @@ throughout with a nonzero vague limit before division by its mass.
 In~\S\S~7.3--7.4 the index $n$ runs along this subsequence. Symbols $f$ in the test functionals below denote
 compact smooth tests on the fixed $X$, pulled to each current cover. Write $dm_n$ for probability on that
 cover. The fixed-base transfers only use right derivatives of these tests. The eigenfunction is
-$I_n(v^{\circ})$. The functionals $B_n$ and $F_n$ below are linear in the first vector and conjugate-linear
-in the second.
+$I_n(v^{\circ})$. For the fine lift we write the vector arguments in the opposite order from the packet
+inner product of~\S~7.1. The pairings $B_n$, $F_n$ and their limits are linear in the first vector and
+conjugate-linear in the second.
 
 We use Harish-Chandra's spherical representation theorem~\cite{Helgason} and the archimedean unitary dual
-theorem for $\GL_n(\R)$ in its unitary parabolic induction formulation~\cite{Vogan}. Here is the particular
-formulation used. A cyclic normalized spherical joint eigenvector in a unitary representation generates the
-irreducible spherical representation with its character. For the split real general linear group the
-spherical unitary representations are normalized unitary inductions of determinant characters with imaginary
-exponents on blocks, and complementary pairs of equal-size determinant blocks of exponents $i t+s, i t-s,
+theorem for $\GL_d(\R)$ in its unitary parabolic induction formulation~\cite{Vogan}. A cyclic normalized
+spherical joint eigenvector in a unitary representation generates the irreducible spherical representation
+with its character. We apply the unitary dual classification to the $\mathrm{O}(d)$-spherical representation
+of the full group, then restrict to $\GL_d(\R)^+=\R_{>0}\SL_d(\R)$ with trivial positive central action.
+In this spherical case normalized parabolic induction uses determinant characters with imaginary exponents
+on blocks, and complementary pairs of equal-size determinant blocks of exponents $i t+s, i t-s,
 0<s<1/2$. One may permute these unitary building blocks and group them by induction in stages. The real
 parts of the infinitesimal parameters in fixed dimension are bounded, including the half-sum shifts inside a
 determinant block. The spherical vector is the tensor spherical vector in the compact picture. This
@@ -1752,8 +1708,10 @@ $\Delta=\GL_d(\Z[S_0^{-1}])^+$ with positive determinant. In particular $\Gamma$
 in~\S~7
 and $r\in \Delta$ write $B_{h,r}(g,\xi)$ for the array of $J_h([r]g,\xi)$ pulled back to the labels in the
 basis $g$ by sending each row $L$ to $Lr^{-1}$. For each finite list the transport is defined on all
-sufficiently late terms, because the indices use only finitely many primes in $S_0$. This includes common
-scalar corrections. Form the limit Gram measures on $G$ times momentum by a further diagonal extraction,
+sufficiently late terms, because the indices use only finitely many primes in $S_0$. For $p\in S_0$ we
+then have $B_{h,pr}=B_{h,r}$ since $[pI]=I$ and multiplication by the unit $p^{-1}$ at each prime of
+the level fixes every projective label. Returning to the packet convention of~\S~7.1, conjugate-linear
+in the first slot, form the limit Gram measures on $G$ times momentum by a further diagonal extraction,
 \[
 \langle B_{h,r}(g,\xi),B_{h,s}(g,\xi)\rangle\,dg\,d\xi,\qquad r,s\in\Delta,
 \]
@@ -1792,6 +1750,10 @@ $\Gamma$-equivariant for these evaluations and has norm one on a fundamental set
 $\nu$. The zero residuals give vector equalities by positivity. The same rule with counting fibers applies
 if a rational mark $R$ is sent to $aR$. All these identities can be imposed on one conull set by
 countability and quasi-invariance.
+
+The scalar identity for the arrays gives $v_{pr}=v_r$ for $p\in S_0$ and $r\in\Delta$, in particular
+$v_{pI}=v_1$. Since $J_{pI}=1$ and scalars fix the subspace marks, $pI$ acts trivially on the marked
+space. Thus $\diag(pI_m,I_k)$ and $\diag(I_m,p^{-1}I_k)$ give the same operator $A_m=C_k$ of~\S~3.
 
 For equivariant sections the norm on a fundamental set is independent of the set. A finite correspondence
 has the adjoint obtained by reversal, by splitting into sheets, changing variables as above and using
@@ -1988,8 +1950,9 @@ index is $q^2$. For distinct primes $p,r$ with powers $q,u$, the block of $V_p V
 $(qu)^{-(d-2)/2}$ by uniqueness of the intermediate lattice separating the prime parts.
 
 For scalar inputs $a$, take maps $a\mapsto a\Psi$ at index $0$ and $a\mapsto V_p^*(a\Psi)$ at the other
-indices, with the common momentum variable. The pairings $Q_{ij}(a,b)$ give a positive matrix on every
-finite input list. They have
+indices, with the common momentum variable. The pairings $Q_{ij}(a,b)$ use the Gram convention
+of~\S~8.1, conjugate-linear in $a$ and linear in $b$. They give a positive matrix on every finite input
+list and satisfy
 \[
 \begin{gathered}
  Q_{00}(a,b)=\int\bar a b\,d\nu,\qquad Q_{pp}(a,a)\le\int|a|^2\,d\nu,\\
@@ -2783,18 +2746,18 @@ digit contributes the parabolic flag count for roots positive on $\lambda$, with
 the split Bruhat cells. A root of value $l>0$ then costs $l-1$ more digits. This gives unweighted degree
 $p^{2\rho_C(\lambda)}$ times the ratio of the Weyl and stabilizer Poincar\'e polynomials at $q$.
 
-\item We use the strongly orthogonal roots estimate of Oh~\cite{Oh}. For the split simply connected group
+\item We use the strongly orthogonal roots estimate of Oh~\cite[Theorem~1.1]{Oh}. For the split simply connected group
 $\Sympl(2g,\Q_p)$ of rank at least two, on the orthogonal complement of invariants, a unit
 hyperspecial-fixed coefficient at $\lambda$ is bounded by
 \[
 \prod_{i=1}^g(1+2\lambda_i)p^{-\lambda_i}.
 \]
 Indeed take the strongly orthogonal positive roots $2e_i$. Neither their pairwise sums nor differences are
-roots. The rank-one $\PGL_2$ spherical function at distance $j$ is $p^{-j/2}(1+j(p-1)/(p+1))$, so at
-$j=2\lambda_i$ it is at most the displayed factor. The compact orbit dimensions are one. The group is
-generated
-by its root groups. The unitary realization in~\S~12.1 allows us to apply this coefficient theorem to the
-compressed sums.
+roots. On the Cartan representative with paired exponents $a(\lambda)$ the root $2e_i$ has valuation
+$2\lambda_i$, the distance $j$ in the rank-one $\PGL_2$ tree. The spherical function there is
+$p^{-j/2}(1+j(p-1)/(p+1))$, giving the displayed factor for $j=2\lambda_i$. Both compact orbit dimensions
+are one, and the root groups generate $\Sympl(2g,\Q_p)$. Thus the unitary realization in~\S~12.1 meets
+the hypotheses of the coefficient bound on the complement of the invariant vectors.
 \end{itemize}
 
 On the nontrivial spectral part these give
@@ -2893,8 +2856,10 @@ equivariant for every rational change of coordinates. Hence almost surely $B_{\Q
 \subsection{Center of the associative algebra}\label{sec:13.1}
 
 If the center is a field of degree $s\ge 2$, take a positive-measure set $E$ with one fixed original $\hQ$
-in chosen Borel lifts, possible by countability if this case has positive probability. Every rational return
-between these lifts normalizes $\hQ$ and the field. A primitive field element $J$, scaled to be integral,
+in chosen Borel lifts, possible by countability if this case has positive probability. Intersect $E$ with
+the preimage under the lift of a sufficiently large member of a compact exhaustion of $G$. The resulting
+set still has positive measure and its lifts are bounded as required in~\eqref{eq:8.7}. Every rational
+return between these lifts normalizes $\hQ$ and the field. A primitive field element $J$, scaled to be integral,
 acts with each geometric multiplicity $d/s$. Outside finitely many primes the field splits over an
 unramified extension with integral eigenspace splitting of the standard lattice, by excluding the polynomial
 discriminant. For a returning matrix $T, T J T^{-1}$ is integral locally since it is one of finitely many
@@ -3002,8 +2967,9 @@ the other summands trivial. Its coroot would give the second excluded pattern.
 
 \subsection{Counting in a reductive normalizer}\label{sec:13.4}
 
-As in~\S~13.1, if a remaining case has positive measure, take a positive measure set $E$ with one fixed
-original rational $\hQ$ of this type. All returns used for $E$ are in the rational points of its normalizer
+As in~\S~13.1, if a remaining case has positive measure, fix one original rational $\hQ$ by countability.
+Restrict its set of lifts to a compact exhaustion term in $G$ leaving a positive-measure set $E$ on $X$
+with bounded lifts for~\eqref{eq:8.7}. All returns used for $E$ are in the rational points of its normalizer
 up to scalar, which also belongs to that normalizer. We give the local bound on the number of row lattices
 at a suitable infinite set of primes.
 
@@ -3223,20 +3189,30 @@ exact levels $\prod p^{a_p}$ and $\prod p^{b_p}$. Take them invariant also under
 coordinates by working with the full compact subgroup of the real projective group. Thus each evaluates
 intrinsically on Euclidean lattices up to scaling with the indicated labels. Write them as $f_A$ and $f_B$.
 
-We justify existence at these exact levels. For split adjoint $\PGL_n, n\ge 2$, use the congruence cuspidal
-Weyl law of Lindenstrauss and Venkatesh~\cite{LV}, at each fixed line level. The spherical counting leading
-coefficient relative to level one is the index, namely the multiplicative sequence with
+We justify existence at these exact levels. For split adjoint $\PGL_n$, $n\ge 2$, apply the congruence
+cuspidal Weyl law of Lindenstrauss and Venkatesh~\cite[Theorem~1]{LV} at each fixed line level. At infinity
+take the full maximal compact $\mathrm{PO}(n)$ at every level, including level one. The leading coefficient
+of the spherical count relative to level one is the index, namely the multiplicative sequence with
 \[
 D_n(0)=1,\qquad D_n(j)=p^{(j-1)(n-1)}\frac{p^n-1}{p-1}\qquad(j\ge1).
 \]
 Indeed the finite level condition stabilizes a projective primitive row, and the finite determinant units
-are unrestricted. At infinity use the quotient by the full maximal compact, so the integral component group
-causes no relative factor. The adelic description is the rational lattice description of~\S~1, with
-unoriented bases and compact rotations. Cuspidal $\GL_n$ factors are generic. By Reeder's oldform dimension
-theorem for $\GL_n$~\cite{Reeder}, the dimension at mirabolic exponent $c+j$ in a generic representation of
-conductor $c$ is the binomial coefficient with top $j+n-1$ and bottom $n-1$, for $j\ge 0$. In trivial
-central character this is the line dimension. At unramified primes the spherical dimension is one. Thus the
-counting functions with multiplicity are the convolution over levels of the exact-conductor counts with
+are unrestricted. The adelic description is the rational lattice description of~\S~1 with unoriented bases,
+so the integral component group causes no relative factor.
+
+The cuspidal $\GL_n$ factors are generic. Use the conductor theorem~\cite{JPSS,Jacquet} and Reeder's
+oldform dimension theorem~\cite{Reeder} in the convention of~\S~1.1. Thus $K_1(p^t)$ fixes the last
+coordinate row $e_n$ modulo $p^t$. For an irreducible generic representation $\pi_p$ of conductor exponent $c$,
+\[
+ \dim \pi_p^{K_1(p^t)}=
+ \begin{cases}
+ 0 & t<c,\\
+ \binom{j+n-1}{n-1} & t=c+j,\quad j\ge0 .
+ \end{cases}
+\]
+With trivial central character this also gives the dimension for the projective stabilizer $K_0(p^t)$.
+At unramified primes the spherical dimension is one. Thus the counting functions with multiplicity
+are the convolution over levels of the exact-conductor counts with
 these local dimensions. Only finitely many levels are involved for each inversion, and the Archimedean
 eigenvalue is unchanged.
 
@@ -3380,35 +3356,40 @@ $1,1,-2$ of a generator for a triple if $d$ is odd. All are primitive, including
 odd and the order at $h=1$ exceeds two. Extend by zero off units.
 
 Take a complete primitive flag in a row lattice and an adapted basis whose last $j$ rows give the rank $j$
-mark. For each prime, evaluate the line function on a generator with coordinates $X_i$ by
+mark. For each $p$ put $h=h_p$ and take the coordinates $X_i$ of a line generator modulo $p^{dh}$.
+On the support write
 \[
-f_p(X)=\prod_i\chi_i(r_i),\qquad X_i=p^{(d-i)h}r_i,\qquad r_i\in(\Z/p^h\Z)^\times.
+X_i=p^{(d-i)h}\tilde r_i,\qquad \tilde r_i\in(\Z/p^{ih}\Z)^\times,\qquad
+r_i=\tilde r_i\bmod p^h .
 \]
-It is zero unless all these valuations occur exactly. Read $r_i$ modulo $p^h$. A scalar unit has no effect.
+Set $f_p(X)=\prod_i\chi_i(r_i)$ there and zero unless all the indicated valuations occur exactly.
+The higher $(i-1)h$ digits of each unit $\tilde r_i$ are free. A scalar unit has no effect.
 Upper triangular integral basis changes preserving the flag have diagonal signs. Earlier coordinates mixed
 into a later one have at least $h$ extra digits of divisibility. Thus the function is intrinsic. Its last
 reduction trace is zero by variation of $X_1$ and primitivity of $\chi_1$, normalizing the unit last
 coordinate. The first $i$ with smallest valuation among the upper $d-j$ coordinates is $d-j$, giving
 $\ell=jh$ at every rank $j$.
 
-On a column with coordinates $Y_i$ its normalized Fourier transform is supported on
+For column coordinates $Y_i$ modulo $p^{dh}$ the normalized Fourier transform is supported on
 \[
-Y_i=p^{(i-1)h}s_i,\qquad s_i\in(\Z/p^h\Z)^\times.
+Y_i=p^{(i-1)h}\tilde s_i,\qquad \tilde s_i\in(\Z/p^{(d-i+1)h}\Z)^\times,\qquad
+s_i=\tilde s_i\bmod p^h .
 \]
-There it equals a common phase times $\prod \chi_i(s_i)^{-1}$. Indeed summing the extra $(i-1)h$ digits of
-$r_i$ forces that divisibility of $Y_i$. The remaining primitive Gauss sum vanishes on nonunits and has
+There it equals a common phase times $\prod_i\chi_i(s_i)^{-1}$, independently of the higher digits of
+$\tilde s_i$. Indeed summing the extra $(i-1)h$ digits of $\tilde r_i$ forces $p^{(i-1)h}\mid Y_i$.
+The remaining primitive Gauss sum vanishes on nonunits and has
 modulus $p^{h/2}$ on units. To check this, multiplication by a unit congruent to one at the previous level
 with nontrivial character kills each nonunit frequency, using any nontrivial character value for $h=1$.
 Unit substitution and Plancherel give the modulus. The digit counts and the $d$ such moduli cancel the
 factor $p^{-d^2h/2}$. This is exactly $J$ on these inputs.
 
 On a supported line choose a triangular basis matrix for its preimage, with diagonal $p^{(d-1)h}$
-throughout. Row $i$ can be chosen congruent modulo $p^{dh}$ to $p^{(i-1)h} r_i^{-1}$ times the line
-generator. Earlier entries vanish modulo this modulus, and the diagonal has the stated residue. Choose those
-entries exactly zero and the diagonal exactly as prescribed. Its determinant gives the entire index, hence
-it is a basis. The coefficient column defining the incoming hyperplane has exactly the displayed form with
-$s_i=r_i^{-1} \bmod p^h$. The transform at that endpoint therefore agrees with the source function up to
-its common phase. After normalization all successive one-dimensional quotient lengths of the flag are
+throughout. Choose any unit lift $u_i$ of $r_i^{-1}$ modulo $p^h$. Take row $i$ congruent modulo $p^{dh}$
+to $p^{(i-1)h}u_i X$. Earlier entries vanish modulo this modulus, and the diagonal has the stated residue.
+Choose those entries exactly zero and the diagonal exactly as prescribed. Its determinant gives the entire
+index, hence it is a basis. The coefficient column defining the incoming hyperplane has
+$\tilde s_i=u_i\bmod p^{(d-i+1)h}$ and $s_i=r_i^{-1}$. The transform therefore agrees with the source
+function up to its common phase. After normalization all successive one-dimensional quotient lengths of the flag are
 unchanged by the triangular matrix. At other primes this matrix has common unit diagonal and upper
 triangular shape, preserving their functions.
 
@@ -3476,21 +3457,40 @@ distinct neighbors of relative type $(1,0,\ldots,0,-1)$. In fact the correspondi
 have intersection of index $p$ in each. For $e\ge 2$ put the first equation in the form $z_d=0$ modulo
 $p^e$. The second adds $p^{e-1}$ times a nonzero linear form on the first $d-1$ coordinates modulo $p$. For
 $e=1$ use two independent equations. The number of lifts including the original is $r=p^{d-1}$ for $e\ge
-2$ and $(p^d-1)/(p-1)$ for $e=1$. Cauchy--Schwarz and swapping the symmetric sibling relation then give
+2$ and $(p^d-1)/(p-1)$ for $e=1$.
+
+For an unmarked frame $x\in X$ let $\mathcal N_p(x)$ be the full list of neighbors of type
+$(1,0,\ldots,0,-1)$ at $p$, standard elsewhere, as in~\S~1.2 on $X$. Put
 \[
-\nu(E)\le(r-1)\int \#\{\text{such neighbors in }E\}\,d\nu .
+ (T_p\varphi)(x)=\sum_{y\in\mathcal N_p(x)}\varphi(y).
 \]
-Indeed the marked source values sum to zero with their siblings and a given marked sibling has at most one
-lift for each projected neighbor. This passes to vague limits by properness for fixed $p$. It is much weaker
-than a preserved unit-mass coupling. In particular it is satisfied by the examples in~\S\S~15.2--15.3.
+For the projected squared mass $\nu$ and every nonnegative $\varphi\in C_c(X)$ we have
+\[
+ \int_X\varphi\,d\nu\le (r-1)\int_X T_p\varphi\,d\nu .
+\]
+Indeed the marked value is minus the sum of its $r-1$ siblings. Apply Cauchy--Schwarz, multiply by the
+test at the source and interchange the two members of each ordered sibling pair in the integral.
+For each fixed mark the siblings project to distinct members of $\mathcal N_p(x)$, so the full sum
+bounds their contribution after forgetting the mark. Both projections of this fixed correspondence are
+proper finite covers, hence $T_p\varphi\in C_c(X)$. The inequality therefore passes to vague limits
+at fixed $p$ and $r$, even when $e\ge2$ tends to infinity. This is domination of Radon measures,
+$\nu\le(r-1)T_p^*\nu$, and consequently for every Borel set $E$
+\[
+ \nu(E)\le (r-1)\int_X\sum_{y\in\mathcal N_p(x)}\ind_E(y)\,d\nu(x).
+\]
+This is much weaker than a preserved unit-mass coupling. In particular it is satisfied by the examples
+in~\S\S~15.2--15.3.
 
 \subsection{Scope of the conclusions}\label{sec:15.5}
 
-Theorem~1 is uniform for every $0<r\le1$, including below any level-dependent scale. The growing cap in
-Theorem~1a still imposes a finite bound at each fixed $P$. It does not cover the levels $N_j$ of~\S~15.4.
+Theorem~1 is uniform for every $0<r\le1$, including below any level-dependent scale. It remains open
+whether tightness holds if the fixed exponent bound $b$ in (S) is replaced by a growing cap $(\log P)^a$
+for any fixed $a>0$, with the same prime count and nonresonance condition. Even this weaker supply
+condition fails for the levels $N_j$ of~\S~15.4, as one sees by fixing the window and letting $j\to\infty$.
 
-Theorem~3 identifies the surviving mass for all bounded exponent patterns. The real argument
-of~\S\S~7.3--7.6 needs a finite distribution of the actual exterior-vector lengths. Mass lost at infinity
+Theorem~3 identifies the surviving mass under (B), including the allowed sparse exceptions of arbitrary
+depth. The real argument of~\S\S~7.3--7.6 needs a finite distribution of the actual exterior-vector
+lengths. Mass lost at infinity
 gives no such distribution. Thus the argument cannot give tightness by itself.
 
 In particular, tightness for general $d$-th-power-free levels in composite dimension remains open here when
@@ -3537,6 +3537,11 @@ Graduate Texts in Mathematics, vol.~9, Springer, 1972.
 H.~Jacquet, I.~I.~Piatetski-Shapiro and J.~Shalika,
 Conducteur des repr\'esentations du groupe lin\'eaire,
 \emph{Math. Ann.} \textbf{256} (1981), 199--214.
+
+\bibitem{Jacquet}
+Herv\'e Jacquet,
+A correction to Conducteur des repr\'esentations du groupe lin\'eaire,
+\emph{Pacific J. Math.} \textbf{260} (2012), no.~2, 515--525.
 
 \bibitem{LO}
 J.~C.~Lagarias and A.~M.~Odlyzko,

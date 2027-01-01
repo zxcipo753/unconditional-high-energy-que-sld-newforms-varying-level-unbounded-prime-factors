@@ -4,7 +4,7 @@
   "publication_type": "preprint",
   "access_right": "open",
   "license": "cc-by-4.0",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "publication_date": "2027-01-01",
   "creators": [
     {
@@ -23,7 +23,7 @@
       "orcid": "0009-0009-2486-2485"
     }
   ],
-  "description": "We prove uniform tightness and high-energy arithmetic quantum unique ergodicity for spherical cuspidal newforms of every squarefree level on congruence quotients of SL(d, R) for d at least 4. In prime dimension we obtain both conclusions for every d-th-power-free level. The number of prime divisors may tend to infinity, and every fixed prime may eventually divide the level. We work with exact conductor and trivial central character, projecting squared mass to the space of unimodular lattices. A uniform power bound for the first minimum follows from a separate supply of primes at each parabolic rank. For windows ending at P, we obtain a stretched exponential estimate when the exponent cap grows as (log P)^a for a fixed nonnegative a less than one half. For arbitrary bounded exponents, every vague limit at high energy is a multiple of Haar probability. The identification uses a spherical radial equation at the real place and counts of arithmetic returns to shrinking sets of planes. At a ramified prime p a rank k can have zero height displacement exactly when d divides k times the exponent of p in the level. We construct escaping functions satisfying the ramified identities at these resonances and prove that they have nonzero constant terms.",
+  "description": "First released on 2027-01-01 (v1 DOI: 10.5281/zenodo.25870775). This revision withdraws the growing-exponent extension (Theorem 1a) from the initial release after an independent audit identified a curvature-sign error in its localization step, while retaining the complete unconditional proofs of Theorems 1–3, the squarefree and prime-dimensional varying-level QUE corollary, and the resonance classification.\n\nWe prove uniform tightness and high-energy arithmetic quantum unique ergodicity for spherical cuspidal newforms of every squarefree level on congruence quotients of SL(d, R) for d at least 4. In prime dimension we obtain both conclusions for every d-th-power-free level. The number of prime divisors may tend to infinity, and every fixed prime may eventually divide the level. We work with exact conductor and trivial central character, projecting squared mass to the space of unimodular lattices. A uniform power bound for the lower tail of the first minimum follows from a separate supply of unramified or nonresonant primes of bounded exponent at each parabolic rank. For arbitrary bounded exponents, every vague limit at high energy is a multiple of Haar probability. This conclusion allows exceptions of unrestricted depth subject to a counting bound on the exceptional primes. The identification uses a spherical radial equation at the real place and counts of arithmetic returns to shrinking sets of planes. At a ramified prime p a rank k can have zero height displacement exactly when d divides k times the exponent of p in the level. We construct escaping functions satisfying the ramified identities at these resonances and prove that they have nonzero constant terms.",
   "notes": "The manuscript is licensed under CC BY 4.0. The verification code is licensed under the MIT License.",
   "related_identifiers": [
     {

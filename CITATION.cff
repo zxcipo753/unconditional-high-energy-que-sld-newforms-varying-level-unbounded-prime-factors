@@ -2,7 +2,7 @@ cff-version: "1.2.0"
 message: "Please cite this release when using the verification code."
 type: software
 title: "Unconditional high-energy arithmetic quantum unique ergodicity for SL(d) newforms of varying squarefree level and of d-th-power-free level in prime dimension"
-version: "1.0.0"
+version: "1.0.1"
 date-released: "2027-01-01"
 authors:
   - given-names: "Qian"
